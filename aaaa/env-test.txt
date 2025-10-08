@@ -1,0 +1,2 @@
+VITE_GOOGLE_CLIENT_ID=47429239553-37fjsd9gbpf5prfem5hs6n473j5696bm.apps.googleusercontent.com
+
