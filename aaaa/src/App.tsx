@@ -73,12 +73,12 @@ const GoogleOAuthHandler: React.FC = () => {
 
         switch (userType) {
           case 'user':
-            endpoint = 'http://localhost:5000/api/auth/google-user';
+            endpoint = 'https://bookingappoinment-1.onrender.com//api/auth/google-user';
             storageKey = 'userData';
             redirectPath = '/patient-dashboard';
             break;
           case 'doctor':
-            endpoint = 'http://localhost:5000/api/auth/google-doctor';
+            endpoint = 'https://bookingappoinment-1.onrender.com//api/auth/google-doctor';
             storageKey = 'doctorData';
             redirectPath = '/doctor-dashboard';
             break;
